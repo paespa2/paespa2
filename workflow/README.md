@@ -17,6 +17,12 @@ Documentación portable, modular y **agnóstica de terminal o modelo** (compatib
 | [04_METRICAS_TIEMPOS_Y_CALIDAD.md](./04_METRICAS_TIEMPOS_Y_CALIDAD.md) | Tablero medible de tiempos, consumo de tokens, tasa de verificación y bitácora de mejora continua. |
 | [05_HERENCIA_EVOLUTIVA_DE_SKILLS_Y_HERRAMIENTAS.md](./05_HERENCIA_EVOLUTIVA_DE_SKILLS_Y_HERRAMIENTAS.md) | **Herencia evolutiva versionada:** cómo convertir procesos repetitivos en skills, guardar historial (`history/` + `CHANGELOG.md`) y mejorar sin bajar calidad (compuerta de no-regresión + rollback). |
 | [AGENT_BOOTSTRAP_RULE.md](./AGENT_BOOTSTRAP_RULE.md) | **Regla ligera copiable (`~120` tokens):** bloque listo para pegar en `.agents/rules/` o `CLAUDE.md` de cualquier repositorio para activar este sistema automáticamente. |
+| [06_INVENTARIO_CONFIGURACION.md](./06_INVENTARIO_CONFIGURACION.md) | **Inventario sanitizado de la configuración** (Claude Code + Antigravity): dónde vive cada regla, skill, subagente, hook, MCP y plugin, y cómo reproducirlo en otra computadora. |
+| [07_CHECKLIST_INSTALACION_Y_SALUD_CLAUDE_CODE.md](./07_CHECKLIST_INSTALACION_Y_SALUD_CLAUDE_CODE.md) | Checklist de instalación/actualización (claude doctor), brechas de seguridad y de presupuesto detectadas. |
+| [08_PORTABILIDAD_MULTI_TERMINAL.md](./08_PORTABILIDAD_MULTI_TERMINAL.md) | Adaptadores por herramienta (CLAUDE.md, AGENTS.md, .cursorrules, GEMINI.md) y prueba de arranque de 5 preguntas para cualquier agente. |
+| [plantillas/](./plantillas/) | Plantillas sanitizadas: settings.json, .mcp.json (secretos por variable de entorno), CLAUDE.global.md y líneas de .gitignore. |
+| [metricas/](./metricas/README.md) | Registro append-only de sesiones (sesiones.csv): tiempos, entregables verificados, incidentes y mejoras. |
+| [CHANGELOG.md](./CHANGELOG.md) | Historial de cambios del playbook (solo se agregan entradas). |
 
 ---
 
