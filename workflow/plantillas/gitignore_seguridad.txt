@@ -1,0 +1,7 @@
+# Añadir al .gitignore de cada proyecto (solo agregar líneas; no quitar las existentes)
+.mcp.json
+.env
+.env.*
+*.credentials.json
+.claude/settings.local.json
+.playwright-mcp/

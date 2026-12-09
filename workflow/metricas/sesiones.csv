@@ -1,0 +1,3 @@
+fecha,proyecto,herramienta,foco,duracion_min,tokens_o_contexto,entregables_verificados,evidencia,incidentes,mejora_aplicada
+2026-12-09,laboratorio-trading,claude-code,Arbol H4 oro + NDX D1 + cartera ORO8 (V290-V295),n/d,n/d,"14 corridas de tester con ticks reales; 6/7 familias oro con PF>=1,35 por ventana; 8 familias NDX D1 solo motor C","informes V291-V294 en el laboratorio; compilacion del EA 0 errores 0 advertencias",0,"Documentacion de configuracion y brechas de seguridad (workflow/06-08)"
+2026-12-09,paespa2/workflow,claude-code,Inventario de configuracion y checklist,n/d,n/d,"Documentos 06-08, plantillas y CHANGELOG preparados en local","revision manual pendiente; sin push",0,"Hallazgo: secretos en .mcp.json versionado del laboratorio"

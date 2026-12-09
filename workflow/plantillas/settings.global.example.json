@@ -1,0 +1,22 @@
+{
+  "_comentario": "Plantilla sanitizada de ~/.claude/settings.json. Revisar cada clave antes de aplicar. Las reglas 'deny' y 'ask' son una propuesta, no el estado actual.",
+  "autoUpdatesChannel": "stable",
+  "minimumVersion": "REEMPLAZAR_CON_LA_VERSION_DE_claude_--version",
+  "permissions": {
+    "deny": [
+      "Read(~/.claude/.credentials.json)",
+      "Read(~/.claude.json)",
+      "Read(**/.env)",
+      "Read(**/.env.*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "PowerShell(git push:*)"
+    ]
+  },
+  "env": {
+    "CLAUDE_CODE_GIT_BASH_PATH": "C:\\Program Files\\Git\\bin\\bash.exe"
+  },
+  "agentPushNotifEnabled": true,
+  "enableWorkflows": true
+}

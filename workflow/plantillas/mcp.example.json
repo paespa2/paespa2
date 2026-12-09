@@ -1,0 +1,28 @@
+{
+  "_comentario": "Plantilla de .mcp.json. Los secretos NUNCA van en el archivo: se leen de variables de entorno con la sintaxis ${VARIABLE}. Versionar solo este ejemplo; añadir .mcp.json al .gitignore.",
+  "mcpServers": {
+    "terminal": {
+      "type": "http",
+      "url": "http://127.0.0.1:PUERTO_TERMINAL/mcp",
+      "headers": { "Authorization": "Bearer ${MT5_TERMINAL_MCP_TOKEN}" }
+    },
+    "metaeditor": {
+      "type": "http",
+      "url": "http://127.0.0.1:PUERTO_METAEDITOR/mcp",
+      "headers": { "Authorization": "Bearer ${MT5_METAEDITOR_MCP_TOKEN}" }
+    },
+    "marketdata": {
+      "type": "http",
+      "url": "https://www.metatrader.com/mcp",
+      "headers": { "Authorization": "Bearer ${MT_MARKETDATA_TOKEN}" }
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--user-data-dir", "RUTA_PERFIL_AISLADO", "--output-dir", "RUTA_SALIDA"]
+    },
+    "graphify": {
+      "command": "RUTA_VENV/Scripts/python.exe",
+      "args": ["-m", "graphify.serve", "RUTA_PROYECTO/graphify-out/graph.json"]
+    }
+  }
+}
