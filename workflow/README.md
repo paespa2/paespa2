@@ -1,0 +1,38 @@
+# Sistema Operativo de Trabajo con Agentes IA (`paespa2`)
+
+Documentación portable, modular y **agnóstica de terminal o modelo** (compatible con Antigravity IDE, Claude Code, Codex, Cursor y Gemini CLI) para mantener el mismo **ritmo, calidad, seguridad y control de tokens** en cualquier sesión o computadora.
+
+> **Seguridad pública:** Este paquete NO contiene claves, tokens, cuentas reales, datos personales sensibles ni lógica propietaria de estrategias. Es seguro para versionar en GitHub (`https://github.com/paespa2/paespa2.git`).
+
+---
+
+## Estructura del Sistema
+
+| Archivo | Propósito |
+| :--- | :--- |
+| [00_INICIO_RAPIDO_AGENTE.md](./00_INICIO_RAPIDO_AGENTE.md) | **Punto de entrada universal (Bootstrap):** mapa de todas las cajas disponibles, regla de detección de procesos repetitivos y arranque de sesión. |
+| [01_PROTOCOLO_VERIFICACION_Y_SEGURIDAD.md](./01_PROTOCOLO_VERIFICACION_Y_SEGURIDAD.md) | Filtro de 5 puertas para evaluar herramientas/repos antes de instalar + verificación obligatoria post-acción y protección de IP. |
+| [02_PRESUPUESTO_TOKENS_Y_CUSTOMIZATIONS.md](./02_PRESUPUESTO_TOKENS_Y_CUSTOMIZATIONS.md) | Arquitectura escalable de **Caja de Herramientas por Capas** (`Capa 0` global + `5` Cajas bajo demanda) y control de tokens (`<= 40%`). |
+| [03_AGENTES_Y_RITMO_OPERATIVO.md](./03_AGENTES_Y_RITMO_OPERATIVO.md) | Roles especialistas portables, coordinación entre múltiples chats/terminales sin pisarse y estándar de entrega. |
+| [04_METRICAS_TIEMPOS_Y_CALIDAD.md](./04_METRICAS_TIEMPOS_Y_CALIDAD.md) | Tablero medible de tiempos, consumo de tokens, tasa de verificación y bitácora de mejora continua. |
+| [05_HERENCIA_EVOLUTIVA_DE_SKILLS_Y_HERRAMIENTAS.md](./05_HERENCIA_EVOLUTIVA_DE_SKILLS_Y_HERRAMIENTAS.md) | **Herencia evolutiva versionada:** cómo convertir procesos repetitivos en skills, guardar historial (`history/` + `CHANGELOG.md`) y mejorar sin bajar calidad (compuerta de no-regresión + rollback). |
+
+---
+
+## Cómo iniciar cualquier agente / terminal nueva
+1. Leer este `README.md` y los 4 módulos según la tarea (sin cargar documentación innecesaria).
+2. Respetar los **límites duros**: cero acciones externas sin aprobación explícita, cero modificación de sistemas en producción, cierre inmediato de navegadores automatizados y verificación real de todo entregable.
+3. Registrar tiempos, avances y cualquier ajuste de proceso en `04_METRICAS_TIEMPOS_Y_CALIDAD.md`.
+
+---
+
+## Auditoría de Herramientas GitHub Trending (2026-12-09) — Decisión Final
+
+| Repositorio | Licencia / Estado | Decisión | Razón técnica y de seguridad |
+| :--- | :---: | :---: | :--- |
+| `cathrynlavery/diagram-design` | MIT · Activo | **✅ APROBAR (Instalar tras limpiar budget)** | Skill ligero sin binarios ni permisos de red/navegador; genera 54 tipos de diagramas HTML+SVG editoriales para reportes y entregas a clientes. |
+| `mvanhorn/last30days-skill` | MIT · Activo | **⏸️ EN ESPERA** | Útil para minería social/Polymarket, pero depende de múltiples APIs/scrapers externos; no urgente mientras `search_web` cubra la necesidad. |
+| `jackwener/OpenCLI` | Apache-2.0 · Activo | **❌ RECHAZAR (Seguridad)** | Requiere extensión de Chrome con acceso amplio a cookies/sesiones personales; mayor superficie de riesgo que Playwright MCP aislado. |
+| `stablyai/orca` | MIT · Activo | **❌ RECHAZAR (Redundancia)** | Orquestación externa redundante con el flujo actual en Antigravity + Claude Code. |
+| `RinDig/icm-architect` | MIT · Activo | **❌ RECHAZAR (Redundancia)** | Metodología de carpetas numeradas que ya aplicamos de forma nativa (`00_` a `09_`). |
+| `andrewyng/openworker` | MIT · Activo | **❌ RECHAZAR (Redundancia)** | App de escritorio generalista sin ventaja concreta sobre el entorno actual. |

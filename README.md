@@ -1,4 +1,4 @@
-# Pablo Estrada Patiño
+﻿# Pablo Estrada Patiño
 
 **Analista cuantitativo junior y estratega financiero** · Envigado, Colombia
 Estudiante de Administración Financiera (IUE). Construyo herramientas de datos, automatización e inteligencia artificial para finanzas y contabilidad.
@@ -11,6 +11,7 @@ Estudiante de Administración Financiera (IUE). Construyo herramientas de datos,
 - **Datos y reportes.** SQL (SQLite, PostgreSQL), tableros en Excel con macros, Power BI y Access.
 - **Web y juegos.** ERP de mantenimiento inmobiliario (React, TypeScript, Supabase, Vercel); juegos multijugador en Roblox (Luau).
 - **Agentes de IA y MCP.** Flujos con Claude Code, servidores MCP (MetaTrader, navegador), sub-agentes y APIs de DeepSeek, Gemini, Groq, OpenRouter y Manus AI.
+- **Sistema operativo de trabajo con agentes IA.** Metodología portable, protocolos de seguridad/verificación, presupuesto de tokens y herencia evolutiva de skills documentados en [workflow/](./workflow/README.md).
 
 ## Herramientas
 
