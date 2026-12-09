@@ -16,6 +16,7 @@ Documentación portable, modular y **agnóstica de terminal o modelo** (compatib
 | [03_AGENTES_Y_RITMO_OPERATIVO.md](./03_AGENTES_Y_RITMO_OPERATIVO.md) | Roles especialistas portables, coordinación entre múltiples chats/terminales sin pisarse y estándar de entrega. |
 | [04_METRICAS_TIEMPOS_Y_CALIDAD.md](./04_METRICAS_TIEMPOS_Y_CALIDAD.md) | Tablero medible de tiempos, consumo de tokens, tasa de verificación y bitácora de mejora continua. |
 | [05_HERENCIA_EVOLUTIVA_DE_SKILLS_Y_HERRAMIENTAS.md](./05_HERENCIA_EVOLUTIVA_DE_SKILLS_Y_HERRAMIENTAS.md) | **Herencia evolutiva versionada:** cómo convertir procesos repetitivos en skills, guardar historial (`history/` + `CHANGELOG.md`) y mejorar sin bajar calidad (compuerta de no-regresión + rollback). |
+| [AGENT_BOOTSTRAP_RULE.md](./AGENT_BOOTSTRAP_RULE.md) | **Regla ligera copiable (`~120` tokens):** bloque listo para pegar en `.agents/rules/` o `CLAUDE.md` de cualquier repositorio para activar este sistema automáticamente. |
 
 ---
 
