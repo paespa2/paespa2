@@ -20,6 +20,7 @@ Documentación portable, modular y **agnóstica de terminal o modelo** (compatib
 | [06_INVENTARIO_CONFIGURACION.md](./06_INVENTARIO_CONFIGURACION.md) | **Inventario sanitizado de la configuración** (Claude Code + Antigravity): dónde vive cada regla, skill, subagente, hook, MCP y plugin, y cómo reproducirlo en otra computadora. |
 | [07_CHECKLIST_INSTALACION_Y_SALUD_CLAUDE_CODE.md](./07_CHECKLIST_INSTALACION_Y_SALUD_CLAUDE_CODE.md) | Checklist de instalación/actualización (claude doctor), brechas de seguridad y de presupuesto detectadas. |
 | [08_PORTABILIDAD_MULTI_TERMINAL.md](./08_PORTABILIDAD_MULTI_TERMINAL.md) | Adaptadores por herramienta (CLAUDE.md, AGENTS.md, .cursorrules, GEMINI.md) y prueba de arranque de 5 preguntas para cualquier agente. |
+| [09_MEMORIA_UNIVERSAL_GRAPHIFY.md](./09_MEMORIA_UNIVERSAL_GRAPHIFY.md) | Arquitectura de **Memoria Universal Temporal** en 2 capas (pública sanitizada vs. privada) con `tools/export_chat_timeline_graphify.py` y pasos obligatorios de proyecto nuevo. |
 | [plantillas/](./plantillas/) | Plantillas sanitizadas: settings.json, .mcp.json (secretos por variable de entorno), CLAUDE.global.md y líneas de .gitignore. |
 | [metricas/](./metricas/README.md) | Registro append-only de sesiones (sesiones.csv): tiempos, entregables verificados, incidentes y mejoras. |
 | [CHANGELOG.md](./CHANGELOG.md) | Historial de cambios del playbook (solo se agregan entradas). |
